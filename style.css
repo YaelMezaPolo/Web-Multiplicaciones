@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: orangered;
+  text-align: center;
+}
+
+.container {
+  background-color: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 300px;
+}
+
+h2 {
+  color: darkblue;
+}
+
+input {
+  margin: 5px;
+}
+
+button {
+  background-color: darkblue;
+  color: white;
+  padding: 5px 10px;
+}
+
+#resultado {
+  margin-top: 10px;
+  color: darkred;
+  font-weight: bold;
+}
